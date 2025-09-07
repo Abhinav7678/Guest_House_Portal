@@ -1,6 +1,6 @@
 
 # Guest House Management Portal
-Welcome to the Guest House Management Portal! This web application allows you to conveniently book rooms and meals for your stay at the IIT ROPAR Guest House.
+Welcome to the Guest House Management Portal! This web application allows you to conveniently book rooms and meals for your stay at the IIT Guest House.
 
 ## Features
 * **Room Booking:** Easily book rooms by filling in the reservation form
@@ -24,7 +24,7 @@ Welcome to the Guest House Management Portal! This web application allows you to
 * **Database:** MongoDB
 
 ## Deployment
-The project has been deployed on vercel (https://guest-house-psi.vercel.app)
+The project has been deployed on vercel
 
 ## Software usage info
 * OS: Windows
@@ -33,8 +33,8 @@ The project has been deployed on vercel (https://guest-house-psi.vercel.app)
 ## Installation
 To run the project locally, follow these steps:
 
-1. Clone this repository: `git clone https://github.com/arnavb2004/Guest_House`
-2. Navigate to the project directory: `cd Guest_House`
+1. Clone this repository: `git clone https://github.com/Abhinav7678/Guest_House_Portal.git
+2. Navigate to the project directory: `cd Guest_House_Portal`
 3. Install dependencies: `npm install`
 4. Run client and server: `npm start`
 
